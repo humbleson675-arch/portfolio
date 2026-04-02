@@ -21,7 +21,7 @@ export default function Portfolio() {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  const handleScroll = (id) => {
+  const handleScroll = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
@@ -52,7 +52,7 @@ const projects = [
     description:
       "Full-stack application built with React, Node.js, and MongoDB featuring authentication, dashboards, and financial tracking.",
     year: "2026",
-    github: "https://github.com/",
+    github: "https://github.com/humbleson675-arch/portfolio",
     demo: "#",
   },
   {
@@ -60,7 +60,7 @@ const projects = [
     description:
       "Modern responsive portfolio built with Next.js and Framer Motion showcasing my work and skills.",
     year: "2026",
-    github: "https://github.com/",
+    github: "https://github.com/humbleson675-arch/portfolio",
     demo: "#",
   },
   {
@@ -68,7 +68,7 @@ const projects = [
     description:
       "Secure backend authentication with JWT, email verification, and protected routes.",
     year: "2026",
-    github: "https://github.com/",
+    github: "https://github.com/humbleson675-arch/portfolio",
     demo: "#",
   },
 ];
@@ -263,10 +263,10 @@ const projects = [
         <h2 style={{ fontSize: "2rem", fontWeight: "600", marginBottom: "24px" }}>Connect With Me</h2>
         <p style={{ color: "#4B5563", marginBottom: "24px" }}>Feel free to reach out via email or phone. Open to collaboration, mentorship, and tech projects!</p>
         <div style={styles.btnGroup}>
-          <button style={styles.connectBtn} onClick={() => window.open("mailto:gatluakgatkuoth2@gmail.com")}>Email</button>
+          {/* <button style={styles.connectBtn} onClick={() => window.open("https://mail.google.com/mail/u/0/#inbox")}>Email</button> */}
           <button style={styles.connectBtn} onClick={() => window.open("tel:+254112590503")}>Call</button>
-          <button style={styles.connectBtn} onClick={() => window.open("https://github.com")}>GitHub</button>
-          <button style={styles.connectBtn} onClick={() => window.open("https://linkedin.com")}>LinkedIn</button>
+          <button style={styles.connectBtn} onClick={() => window.open("https://github.com/humbleson675-arch/portfolio")}>GitHub</button>
+          <button style={styles.connectBtn} onClick={() => window.open("https://linkedin.com/in/gatluak-gatkuoth-611bba3b6")}>LinkedIn</button>
         </div>
       </motion.section>
 
